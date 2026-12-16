@@ -1,12 +1,12 @@
 {
   "initialized": true,
   "last_update_id": 513490812,
-  "last_check_iso": "2026-12-09T21:24:49-03:00",
+  "last_check_iso": "2026-12-16T16:42:10-03:00",
   "recommended_route": "ruta_e",
   "route_c_status": 3,
-  "route_e_status": 2,
-  "route_e_reasons": "Novedad en Línea D: «10-12 horario extendido hasta la 1:30 desde C»;Novedad en Línea D: «Tucumán por recital de Maná»",
-  "route_signature": "4943f71fff865759",
+  "route_e_status": 0,
+  "route_e_reasons": "",
+  "route_signature": "784b868140d93575",
   "sent_reports": {
     "2026-12-04": [
       "vuelta"
